@@ -1,0 +1,45 @@
+# Ignore all files
+*
+# But don't ignore .gitignore itself
+!.gitignore
+# Don't ignore the javascript-basics folder and its contents
+!javascript-basics/
+!javascript-basics/**
+# Don't ignore the classwork folder and its contents
+!classwork/
+!classwork/**
+# Don't ignore the JS-ES-Features folder and its contents
+!JS-ES-Features/
+!JS-ES-Features/**
+# Don't ignore the JS-Classes folder and its contents
+!JS-Classes/
+!JS-Classes/**
+# Don't ignore the JS-DOM-Features folder and its contents
+!JS-DOM-Features/
+!JS-DOM-Features/**
+# Don't ignore the js-function folder and its contents
+!js-function/
+!js-function/**
+# Don't ignore the Async-Programming-with-JS folder and its contents
+!Async-Programming-with-JS/
+!Async-Programming-with-JS/**
+# Don't ignore the OOPS-with-JS folder and its contents
+!OOPS-with-JS/
+!OOPS-with-JS/**
+
+!jquery-ajax/
+!jquery-ajax/**
+
+
+!APIs-Endpoints/
+!APIs-Endpoints/**
+!Mini project/
+!Mini project/**
+
+# Don't ignore the MiniProject folder and its contents
+!MiniProject/
+!MiniProject/**
+# But ignore node_modules inside MiniProject
+MiniProject/node_modules/
+MiniProject/node_modules/**
+
