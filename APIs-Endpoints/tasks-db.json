@@ -1,0 +1,34 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Complete project proposal",
+      "priority": "high",
+      "completed": false
+    },
+    {
+      "id": 2,
+      "title": "Review team feedback",
+      "priority": "medium",
+      "completed": true
+    },
+    {
+      "id": 3,
+      "title": "Update documentation",
+      "priority": "low",
+      "completed": false
+    },
+    {
+      "id": 4,
+      "title": "Prepare presentation slides",
+      "priority": "high",
+      "completed": false
+    },
+    {
+      "id": 5,
+      "title": "Schedule client meeting",
+      "priority": "medium",
+      "completed": true
+    }
+  ]
+}
