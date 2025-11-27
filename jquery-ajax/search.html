@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Courses</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .search-container {
+            margin: 20px 0;
+        }
+        .search-input {
+            width: 100%;
+            padding: 12px;
+            font-size: 16px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        .course-list {
+            margin-top: 20px;
+        }
+        .course {
+            background-color: #f9f9f9;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 10px 0;
+            border-left: 4px solid #4CAF50;
+        }
+        .course.hidden {
+            display: none;
+        }
+        .course.match {
+            background-color: #e8f5e9;
+        }
+        .match-count {
+            background-color: #4CAF50;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 10px;
+            font-size: 14px;
+        }
+        .clear-btn {
+            background-color: #f44336;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        .clear-btn:hover {
+            background-color: #d32f2f;
+        }
+        h1 {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>Search Courses</h1>
+    
+    <div class="search-container">
+        <input type="text" id="searchInput" class="search-input" placeholder="Search for courses...">
+        <div>Matched courses: <span id="matchCount" class="match-count">0</span></div>
+        <button id="clearSearch" class="clear-btn">Clear Search</button>
+    </div>
+    
+    <div class="course-list">
+        <div class="course" data-keywords="web development html css javascript">
+            <h3>Web Development Fundamentals</h3>
+            <p>Learn the basics of HTML, CSS, and JavaScript to build responsive websites.</p>
+            <p><strong>Duration:</strong> 8 weeks | <strong>Level:</strong> Beginner</p>
+        </div>
+        
+        <div class="course" data-keywords="python programming data science">
+            <h3>Python for Data Science</h3>
+            <p>Master Python programming for data analysis, visualization, and machine learning.</p>
+            <p><strong>Duration:</strong> 12 weeks | <strong>Level:</strong> Intermediate</p>
+        </div>
+        
+        <div class="course" data-keywords="mobile app development react native">
+            <h3>Mobile App Development with React Native</h3>
+            <p>Build cross-platform mobile applications using React Native framework.</p>
+            <p><strong>Duration:</strong> 10 weeks | <strong>Level:</strong> Intermediate</p>
+        </div>
+        
+        <div class="course" data-keywords="graphic design adobe photoshop illustrator">
+            <h3>Graphic Design Mastery</h3>
+            <p>Comprehensive course on Adobe Photoshop and Illustrator for professional designers.</p>
+            <p><strong>Duration:</strong> 6 weeks | <strong>Level:</strong> Beginner</p>
+        </div>
+        
+        <div class="course" data-keywords="digital marketing seo social media">
+            <h3>Digital Marketing Strategy</h3>
+            <p>Learn SEO, social media marketing, and analytics to grow your business online.</p>
+            <p><strong>Duration:</strong> 8 weeks | <strong>Level:</strong> Beginner</p>
+        </div>
+        
+        <div class="course" data-keywords="cybersecurity networking firewall">
+            <h3>Cybersecurity Fundamentals</h3>
+            <p>Understand network security, firewalls, and protection against cyber threats.</p>
+            <p><strong>Duration:</strong> 10 weeks | <strong>Level:</strong> Advanced</p>
+        </div>
+        
+        <div class="course" data-keywords="machine learning artificial intelligence python">
+            <h3>Machine Learning with Python</h3>
+            <p>Deep dive into machine learning algorithms and AI applications using Python.</p>
+            <p><strong>Duration:</strong> 14 weeks | <strong>Level:</strong> Advanced</p>
+        </div>
+    </div>
+
+    <script src="search.js"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive FAQ</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .faq-container {
+            margin-top: 20px;
+        }
+        .question {
+            background-color: #f0f8ff;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 10px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .question:hover {
+            background-color: #e1f0fa;
+        }
+        .answer {
+            background-color: #f9f9f9;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            display: none;
+        }
+        .answer-input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        h1 {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>Interactive FAQ</h1>
+    
+    <div class="faq-container">
+        <div class="faq-item">
+            <div class="question">How do I create an account?</div>
+            <div class="answer">
+                <p>To create an account, click on the "Sign Up" button at the top right corner of the page. Fill in your details and submit the form. You will receive a confirmation email to verify your account.</p>
+                <input type="text" class="answer-input" placeholder="Have a specific question about accounts?">
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="question">What payment methods do you accept?</div>
+            <div class="answer">
+                <p>We accept all major credit cards including Visa, MasterCard, and American Express. We also support PayPal and bank transfers for larger purchases.</p>
+                <input type="text" class="answer-input" placeholder="Need help with payment methods?">
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="question">How can I track my order?</div>
+            <div class="answer">
+                <p>Once your order is shipped, you will receive an email with a tracking number. You can use this number on our website's tracking page to monitor your shipment status.</p>
+                <input type="text" class="answer-input" placeholder="Enter your order number for tracking">
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="question">What is your return policy?</div>
+            <div class="answer">
+                <p>We offer a 30-day return policy for all unused items in their original packaging. Please contact our customer service to initiate a return and receive a return shipping label.</p>
+                <input type="text" class="answer-input" placeholder="Questions about returns?">
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="question">How do I contact customer support?</div>
+            <div class="answer">
+                <p>You can reach our customer support team via email at support@example.com or by phone at 1-800-123-4567. Our support hours are Monday to Friday, 9 AM to 6 PM EST.</p>
+                <input type="text" class="answer-input" placeholder="What can we help you with?">
+            </div>
+        </div>
+    </div>
+
+    <script src="faq.js"></script>
+</body>
+</html>

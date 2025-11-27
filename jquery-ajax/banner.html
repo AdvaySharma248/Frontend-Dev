@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Special Offer Banner</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .banner-controls {
+            margin: 20px 0;
+        }
+        .control-button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        .control-button:hover {
+            background-color: #45a049;
+        }
+        .banner {
+            background-color: #ffeb3b;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        .banner:nth-child(2n) {
+            background-color: #ffc107;
+        }
+        .banner.hidden {
+            display: none;
+        }
+        h1 {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>Special Offer Banner</h1>
+    
+    <div class="banner-controls">
+        <button id="hideBanner" class="control-button">Hide Banners</button>
+        <button id="showBanner" class="control-button">Show Banners</button>
+        <button id="slideUp" class="control-button">Slide Up</button>
+        <button id="slideDown" class="control-button">Slide Down</button>
+        <button id="fadeIn" class="control-button">Fade In</button>
+        <button id="fadeOut" class="control-button">Fade Out</button>
+    </div>
+    
+    <div class="banners-container">
+        <div class="banner">
+            🎉 Special Offer: 50% off on all electronics this weekend only!
+        </div>
+        
+        <div class="banner">
+            🚚 Free shipping on orders over $50 - Limited time offer!
+        </div>
+        
+        <div class="banner">
+            📱 Buy one smartphone, get a free case and screen protector!
+        </div>
+        
+        <div class="banner">
+            💻 Upgrade your laptop and save up to $300 on select models!
+        </div>
+        
+        <div class="banner">
+            👕 Flash Sale: 30% off all clothing items for the next 2 hours!
+        </div>
+    </div>
+
+    <script src="banner.js"></script>
+</body>
+</html>

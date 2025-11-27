@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Subscription Panel</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .subscription-panel {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .subscription-item {
+            background-color: #f9f9f9;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 10px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .subscription-item.subscribed {
+            background-color: #e8f5e9;
+        }
+        .controls {
+            margin: 20px 0;
+        }
+        .btn {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        .btn:hover {
+            background-color: #45a049;
+        }
+        .btn.unsubscribe {
+            background-color: #f44336;
+        }
+        .btn.unsubscribe:hover {
+            background-color: #d32f2f;
+        }
+        .topic-input {
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            margin-right: 10px;
+        }
+        .success-message {
+            background-color: #d4edda;
+            color: #155724;
+            padding: 10px;
+            border-radius: 4px;
+            margin: 10px 0;
+            display: none;
+        }
+        h1 {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>Event Subscription Panel</h1>
+    
+    <div class="controls">
+        <input type="text" id="newTopic" class="topic-input" placeholder="Enter new subscription topic">
+        <button id="addTopic" class="btn">Add New Topic</button>
+    </div>
+    
+    <div class="success-message" id="successMessage">
+        Subscription action completed successfully!
+    </div>
+    
+    <div class="subscription-panel">
+        <div class="subscription-item" data-topic="technology">
+            <span>Technology Updates</span>
+            <div>
+                <button class="subscribe-btn btn">Subscribe</button>
+                <button class="unsubscribe-btn btn unsubscribe">Unsubscribe</button>
+            </div>
+        </div>
+        
+        <div class="subscription-item" data-topic="sports">
+            <span>Sports News</span>
+            <div>
+                <button class="subscribe-btn btn">Subscribe</button>
+                <button class="unsubscribe-btn btn unsubscribe">Unsubscribe</button>
+            </div>
+        </div>
+        
+        <div class="subscription-item" data-topic="entertainment">
+            <span>Entertainment Alerts</span>
+            <div>
+                <button class="subscribe-btn btn">Subscribe</button>
+                <button class="unsubscribe-btn btn unsubscribe">Unsubscribe</button>
+            </div>
+        </div>
+        
+        <div class="subscription-item" data-topic="finance">
+            <span>Financial Reports</span>
+            <div>
+                <button class="subscribe-btn btn">Subscribe</button>
+                <button class="unsubscribe-btn btn unsubscribe">Unsubscribe</button>
+            </div>
+        </div>
+        
+        <div class="subscription-item" data-topic="health">
+            <span>Health & Wellness</span>
+            <div>
+                <button class="subscribe-btn btn">Subscribe</button>
+                <button class="unsubscribe-btn btn unsubscribe">Unsubscribe</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="subscription.js"></script>
+</body>
+</html>

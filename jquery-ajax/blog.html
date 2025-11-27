@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Blog Posts</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .controls {
+            margin: 20px 0;
+            padding: 15px;
+            background-color: #f0f8ff;
+            border-radius: 5px;
+        }
+        .btn {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        .btn:hover {
+            background-color: #45a049;
+        }
+        .btn.remove {
+            background-color: #f44336;
+        }
+        .btn.remove:hover {
+            background-color: #d32f2f;
+        }
+        .btn.featured {
+            background-color: #ff9800;
+        }
+        .btn.featured:hover {
+            background-color: #f57c00;
+        }
+        .post-form {
+            margin: 20px 0;
+            padding: 15px;
+            background-color: #f9f9f9;
+            border-radius: 5px;
+        }
+        .form-input {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        .blog-posts {
+            margin-top: 20px;
+        }
+        .post {
+            background-color: #ffffff;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        .featured-post {
+            border-left: 5px solid #ff9800;
+            background-color: #fff3e0;
+        }
+        .post-title {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .post-content {
+            margin: 10px 0;
+        }
+        .post-tags {
+            margin: 10px 0;
+        }
+        .tag {
+            display: inline-block;
+            background-color: #e0e0e0;
+            padding: 3px 8px;
+            border-radius: 3px;
+            margin-right: 5px;
+            font-size: 12px;
+        }
+        .highlight {
+            background-color: #ffffcc;
+        }
+        h1 {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>Dynamic Blog Posts</h1>
+    
+    <div class="controls">
+        <button id="addPost" class="btn">Add New Post</button>
+        <button id="prependFeatured" class="btn featured">Prepend Featured Post</button>
+        <button id="removeLast" class="btn remove">Remove Last Post</button>
+    </div>
+    
+    <div class="post-form">
+        <input type="text" id="postTitle" class="form-input" placeholder="Post Title">
+        <textarea id="postContent" class="form-input" placeholder="Post Content" rows="3"></textarea>
+        <input type="text" id="postTags" class="form-input" placeholder="Tags (comma separated)">
+        <button id="submitPost" class="btn">Submit Post</button>
+    </div>
+    
+    <div class="blog-posts">
+        <div class="post">
+            <div class="post-title">Getting Started with jQuery</div>
+            <div class="post-content">jQuery is a fast, small, and feature-rich JavaScript library. It makes things like HTML document traversal and manipulation, event handling, animation, and Ajax much simpler with an easy-to-use API that works across a multitude of browsers.</div>
+            <div class="post-tags">
+                <span class="tag">jQuery</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Tutorial</span>
+            </div>
+        </div>
+        
+        <div class="post">
+            <div class="post-title">Understanding CSS Flexbox</div>
+            <div class="post-content">Flexbox is a one-dimensional layout method for arranging items in rows or columns. Items flex to accommodate additional space or shrink to fit into smaller spaces.</div>
+            <div class="post-tags">
+                <span class="tag">CSS</span>
+                <span class="tag">Layout</span>
+                <span class="tag">Design</span>
+            </div>
+        </div>
+        
+        <div class="post">
+            <div class="post-title">Modern JavaScript ES6 Features</div>
+            <div class="post-content">ES6 introduced many new features to JavaScript including arrow functions, template literals, destructuring, and modules. These features make JavaScript more powerful and easier to work with.</div>
+            <div class="post-tags">
+                <span class="tag">JavaScript</span>
+                <span class="tag">ES6</span>
+                <span class="tag">Programming</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="blog.js"></script>
+</body>
+</html>

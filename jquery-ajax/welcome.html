@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome Page Greeting</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .greeting {
+            font-size: 24px;
+            color: #333;
+            margin-bottom: 20px;
+        }
+        .welcome-message {
+            background-color: #f0f8ff;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome Page Greeting</h1>
+    
+    <div id="greeting" class="greeting">Loading...</div>
+    
+    <button id="changeGreeting">Change Greeting</button>
+    <button id="toggleWelcome">Toggle Welcome Message</button>
+    
+    <div id="welcomeMessage" class="welcome-message" style="display: none;">
+        <h2>Welcome to Our Website!</h2>
+        <p>We're glad you're here. Enjoy your visit!</p>
+    </div>
+
+    <script src="q1-welcome.js"></script>
+</body>
+</html>
